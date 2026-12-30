@@ -1,0 +1,23 @@
+Validation Check,Expected,Actual,Status
+Dashboard contains districts,> 0,15,PASS
+Missing values,0,0,PASS
+Duplicate districts,0,0,PASS
+Negative allocations,0,0,PASS
+Budget limit,"<= ₹5,000,000.00","₹632,500.00",PASS
+Merchant onboarding capacity,10000,1150,FAIL
+Expected active merchants,7000.0,161.0,FAIL
+Field agents required,91,11,FAIL
+District merchant gap violations,0,0,PASS
+District budget calculations,0,15,FAIL
+Remaining merchant gap calculations,0,0,PASS
+Gap closure percentage,0,0,PASS
+District activation calculations,0,15,FAIL
+Agent-day calculations,0,0,PASS
+Maximum district limit,<= 20,15,PASS
+Total budget reconciliation,5000000,632500.0,FAIL
+Integer merchant allocations,0,0,PASS
+Input verification - Cost_Per_Merchant,500,[550.0],FAIL
+Input verification - Activation_Rate_Pct,70.0,[14],FAIL
+Input verification - Working_Days,22,[23],FAIL
+Input verification - Daily_Productivity,5,[5],PASS
+Selected strategy,Balanced,['Balanced'],PASS

@@ -1,0 +1,25 @@
+Category,Parameter,Value,Unit,Classification,Source,Source_Year,Reference_URL
+Acquisition,Merchant_Acquisition_Cost,550.0,INR,Historical Benchmark Midpoint,BCG PhonePe Report,2022,https://www.phonepe.com/pulsestatic/804/pulse/static/83bc2c9e9038369af2eb9eb7d62cb49f/PhonePe_Pulse_BCG_report.pdf
+Acquisition,Low_Cost_Scenario,400.0,INR,Assumption,Sensitivity Analysis,,
+Acquisition,High_Cost_Scenario,750.0,INR,Assumption,Sensitivity Analysis,,
+Acquisition,Stress_Cost_Scenario,1000.0,INR,Assumption,Sensitivity Analysis,,
+Workforce,Monthly_Employee_Salary,25000.0,INR,Historical Salary Upper Reference,NSDC JobX,2024,https://www.nsdcjobx.com/Jobdescription/JD20240229121222.pdf
+Workforce,Daily_Merchant_Visits,25.0,Visits,Historical Target Midpoint,NSDC JobX,2024,https://www.nsdcjobx.com/Jobdescription/JD20240229121222.pdf
+Workforce,Monthly_Working_Days,24.0,Days,Assumption,Operational Scenario,,
+Workforce,Onboarding_Conversion_Rate,0.1,Ratio,Assumption,Operational Scenario,,
+Workforce,Campaign_Duration,3.0,Months,Assumption,Operational Scenario,,
+Activation,Registered_Merchants_India,51600000.0,Merchants,Reported Figure,PhonePe Investor Document,2026,https://ir.phonepe.com/investor-relations/phonepe-limited-addendum-to-the-udrhp-1.pdf
+Activation,Monthly_Active_Merchants,10880000.0,Merchants,Reported Figure,PhonePe Investor Document,2026,https://ir.phonepe.com/investor-relations/phonepe-limited-addendum-to-the-udrhp-1.pdf
+Activation,New_Merchant_Activation_Rate,0.4,Ratio,Assumption,Activation Scenario,,
+Expansion,Total_Budget,5000000.0,INR,Assumption,Business Scenario,,
+Expansion,Target_States,5.0,States,Assumption,Business Scenario,,
+Expansion,Target_Districts,15.0,Districts,Assumption,Business Scenario,,
+Expansion,Maximum_State_Allocation,0.3,Ratio,Assumption,Diversification Constraint,,
+Expansion,Minimum_Opportunity_Score,70.0,Score,Assumption,Business Scenario,,
+Expansion,Acquisition_Cost_Multiplier,1.0,Multiplier,Assumption,Operational Scenario,,
+Scoring,Merchant_Gap_Weight,0.35,Ratio,Assumption,Business Hypothesis,,
+Scoring,User_Growth_Weight,0.25,Ratio,Assumption,Business Hypothesis,,
+Scoring,Transaction_Activity_Weight,0.25,Ratio,Assumption,Business Hypothesis,,
+Scoring,Market_Size_Weight,0.15,Ratio,Assumption,Business Hypothesis,,
+Industry_Context,Planned_Sales_Hiring_Floor,20000.0,Employees,Announced Plan - More Than,PhonePe Press Release,2026,https://www.phonepe.com/press/phonepe-announces-big-rural-merchant-expansion-plans-to-hire-20-000-additional-on-roll-sales-employees-in-rural-india-and-deploy-50-lakh-payment-devices
+Industry_Context,Planned_Device_Deployment_Floor,5000000.0,Devices,Announced Plan - More Than,PhonePe Press Release,2026,https://www.phonepe.com/press/phonepe-announces-big-rural-merchant-expansion-plans-to-hire-20-000-additional-on-roll-sales-employees-in-rural-india-and-deploy-50-lakh-payment-devices

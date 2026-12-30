@@ -1,0 +1,158 @@
+{
+    "total_budget": 5000000.0,
+    "merchant_acquisition_cost": 550.0,
+    "acquisition_cost_multiplier": 1.0,
+    "effective_cost_per_merchant": 550.0,
+    "target_states": 5,
+    "target_districts": 15,
+    "maximum_state_allocation": 0.3,
+    "minimum_opportunity_score": 70.0,
+    "monthly_employee_salary": 25000.0,
+    "daily_merchant_visits": 25.0,
+    "monthly_working_days": 24,
+    "onboarding_conversion_rate": 0.1,
+    "campaign_duration_months": 3,
+    "activation_rate": 0.4,
+    "minimum_selection_frequency": 80.0,
+    "default_strategy": "Balanced",
+    "scoring_features": [
+        "National_Merchant_Gap_Pct",
+        "User_YoY_Growth_Pct",
+        "Transactions_Per_User",
+        "Registered_Users"
+    ],
+    "feature_weights": {
+        "National_Merchant_Gap_Pct": 0.35,
+        "User_YoY_Growth_Pct": 0.25,
+        "Transactions_Per_User": 0.25,
+        "Registered_Users": 0.15
+    },
+    "expansion_strategies": {
+        "Balanced": {
+            "National_Merchant_Gap_Pct": 0.35,
+            "User_YoY_Growth_Pct": 0.25,
+            "Transactions_Per_User": 0.25,
+            "Registered_Users": 0.15
+        },
+        "Growth First": {
+            "National_Merchant_Gap_Pct": 0.2,
+            "User_YoY_Growth_Pct": 0.45,
+            "Transactions_Per_User": 0.25,
+            "Registered_Users": 0.1
+        },
+        "Coverage First": {
+            "National_Merchant_Gap_Pct": 0.5,
+            "User_YoY_Growth_Pct": 0.15,
+            "Transactions_Per_User": 0.2,
+            "Registered_Users": 0.15
+        }
+    },
+    "weight_scenarios": {
+        "Balanced (Original)": {
+            "National_Merchant_Gap_Pct": 0.35,
+            "User_YoY_Growth_Pct": 0.25,
+            "Transactions_Per_User": 0.25,
+            "Registered_Users": 0.15
+        },
+        "Growth First": {
+            "National_Merchant_Gap_Pct": 0.2,
+            "User_YoY_Growth_Pct": 0.45,
+            "Transactions_Per_User": 0.25,
+            "Registered_Users": 0.1
+        },
+        "Coverage First": {
+            "National_Merchant_Gap_Pct": 0.5,
+            "User_YoY_Growth_Pct": 0.15,
+            "Transactions_Per_User": 0.2,
+            "Registered_Users": 0.15
+        },
+        "Transaction Activity First": {
+            "National_Merchant_Gap_Pct": 0.2,
+            "User_YoY_Growth_Pct": 0.2,
+            "Transactions_Per_User": 0.45,
+            "Registered_Users": 0.15
+        },
+        "Market Size First": {
+            "National_Merchant_Gap_Pct": 0.2,
+            "User_YoY_Growth_Pct": 0.2,
+            "Transactions_Per_User": 0.2,
+            "Registered_Users": 0.4
+        },
+        "Equal Weights": {
+            "National_Merchant_Gap_Pct": 0.25,
+            "User_YoY_Growth_Pct": 0.25,
+            "Transactions_Per_User": 0.25,
+            "Registered_Users": 0.25
+        },
+        "National_Merchant_Gap_Pct -5 pp": {
+            "National_Merchant_Gap_Pct": 0.3,
+            "User_YoY_Growth_Pct": 0.2692307692307692,
+            "Transactions_Per_User": 0.2692307692307692,
+            "Registered_Users": 0.16153846153846152
+        },
+        "National_Merchant_Gap_Pct +5 pp": {
+            "National_Merchant_Gap_Pct": 0.39999999999999997,
+            "User_YoY_Growth_Pct": 0.23076923076923078,
+            "Transactions_Per_User": 0.23076923076923078,
+            "Registered_Users": 0.13846153846153847
+        },
+        "User_YoY_Growth_Pct -5 pp": {
+            "National_Merchant_Gap_Pct": 0.3733333333333333,
+            "User_YoY_Growth_Pct": 0.2,
+            "Transactions_Per_User": 0.26666666666666666,
+            "Registered_Users": 0.16
+        },
+        "User_YoY_Growth_Pct +5 pp": {
+            "National_Merchant_Gap_Pct": 0.3266666666666666,
+            "User_YoY_Growth_Pct": 0.3,
+            "Transactions_Per_User": 0.2333333333333333,
+            "Registered_Users": 0.13999999999999999
+        },
+        "Transactions_Per_User -5 pp": {
+            "National_Merchant_Gap_Pct": 0.3733333333333333,
+            "User_YoY_Growth_Pct": 0.26666666666666666,
+            "Transactions_Per_User": 0.2,
+            "Registered_Users": 0.16
+        },
+        "Transactions_Per_User +5 pp": {
+            "National_Merchant_Gap_Pct": 0.3266666666666666,
+            "User_YoY_Growth_Pct": 0.2333333333333333,
+            "Transactions_Per_User": 0.3,
+            "Registered_Users": 0.13999999999999999
+        },
+        "Registered_Users -5 pp": {
+            "National_Merchant_Gap_Pct": 0.37058823529411766,
+            "User_YoY_Growth_Pct": 0.2647058823529412,
+            "Transactions_Per_User": 0.2647058823529412,
+            "Registered_Users": 0.09999999999999999
+        },
+        "Registered_Users +5 pp": {
+            "National_Merchant_Gap_Pct": 0.32941176470588235,
+            "User_YoY_Growth_Pct": 0.23529411764705885,
+            "Transactions_Per_User": 0.23529411764705885,
+            "Registered_Users": 0.2
+        }
+    },
+    "latest_year": 2026,
+    "latest_quarter": 3,
+    "backtest_periods": [
+        [
+            2022,
+            3
+        ],
+        [
+            2023,
+            3
+        ],
+        [
+            2024,
+            3
+        ],
+        [
+            2025,
+            3
+        ]
+    ],
+    "random_simulations_per_period": 1000,
+    "random_seed": 42
+}

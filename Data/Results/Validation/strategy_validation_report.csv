@@ -1,0 +1,4 @@
+Strategy,Within Budget,Correct Acquisition Cost,Correct Activation,Valid Workforce Capacity,Valid Gap Closure,Valid District Count,Allocation Method
+Growth First,True,False,False,True,True,True,Saved allocation proportions
+Coverage First,True,False,False,True,True,True,Saved allocation proportions
+Balanced,True,False,False,True,True,True,Saved allocation proportions

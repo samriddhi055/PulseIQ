@@ -1,0 +1,37 @@
+State,Year,Quarter,Registered_Users,Registered_Merchants,User_Growth_Pct,Merchant_Growth_Pct,Growth_Gap_PP,Coverage_Status
+Punjab,2026,3,14864398,972937,16.51,6.59,9.92,Widening Gap
+Goa,2026,3,1402503,36759,11.96,4.48,7.48,Widening Gap
+Delhi,2026,3,22149903,1916371,12.07,6.67,5.4,Widening Gap
+Gujarat,2026,3,37353329,2166642,12.52,7.25,5.27,Widening Gap
+Haryana,2026,3,23660651,1737088,12.37,8.78,3.59,Widening Gap
+Lakshadweep,2026,3,19352,375,16.91,13.64,3.27,Widening Gap
+Tamil Nadu,2026,3,41326992,2394243,10.69,7.47,3.22,Widening Gap
+Kerala,2026,3,16839144,1112745,12.09,8.99,3.1,Widening Gap
+Uttar Pradesh,2026,3,92535049,7974199,11.76,8.81,2.95,Widening Gap
+Chandigarh,2026,3,860433,65166,10.86,8.29,2.57,Widening Gap
+Jammu and Kashmir,2026,3,5725088,371352,13.9,11.33,2.57,Widening Gap
+Maharashtra,2026,3,86219528,6205605,10.02,7.76,2.26,Widening Gap
+Puducherry,2026,3,741368,52384,9.42,7.39,2.02,Widening Gap
+Uttarakhand,2026,3,6919704,502330,9.23,7.25,1.98,Widening Gap
+West Bengal,2026,3,44495847,3684610,10.33,8.45,1.88,Widening Gap
+Chhattisgarh,2026,3,13521471,729805,11.7,10.16,1.54,Widening Gap
+Jharkhand,2026,3,16159856,1077104,12.05,10.63,1.42,Widening Gap
+Rajasthan,2026,3,44959122,3384981,11.03,9.81,1.21,Widening Gap
+Madhya Pradesh,2026,3,41048996,3194837,10.45,9.56,0.89,Widening Gap
+Karnataka,2026,3,53448391,3359866,8.43,8.09,0.34,Widening Gap
+Dadra and Nagar Haveli and Daman and Diu,2026,3,708614,28923,12.33,12.36,-0.04,Improving Coverage
+Bihar,2026,3,45224947,3145411,11.69,11.89,-0.2,Improving Coverage
+Himachal Pradesh,2026,3,3660768,156829,9.1,9.69,-0.59,Improving Coverage
+Tripura,2026,3,1294725,58025,16.72,17.47,-0.75,Improving Coverage
+Telangana,2026,3,37124265,2535304,9.15,10.29,-1.14,Improving Coverage
+Odisha,2026,3,22990788,1464808,9.58,11.26,-1.68,Improving Coverage
+Ladakh,2026,3,237657,2740,5.55,8.3,-2.75,Improving Coverage
+Andhra Pradesh,2026,3,34863110,2082168,8.62,12.73,-4.12,Improving Coverage
+Mizoram,2026,3,374145,25702,26.51,31.38,-4.87,Improving Coverage
+Assam,2026,3,14614155,1025123,14.43,23.18,-8.75,Improving Coverage
+Sikkim,2026,3,418005,10010,10.03,19.12,-9.1,Improving Coverage
+Andaman and Nicobar Islands,2026,3,232005,6073,14.26,24.09,-9.83,Improving Coverage
+Arunachal Pradesh,2026,3,999508,38229,19.78,33.5,-13.72,Improving Coverage
+Nagaland,2026,3,626681,20448,17.47,33.16,-15.69,Improving Coverage
+Manipur,2026,3,892423,36818,19.0,43.71,-24.71,Improving Coverage
+Meghalaya,2026,3,871248,23974,23.7,62.04,-38.34,Improving Coverage

@@ -1,0 +1,37 @@
+State,Year,Quarter,Total_Transactions,Previous_YoY_Growth_Pct,Current_YoY_Growth_Pct,Growth_Acceleration_PP,Growth_Status,Emerging_Market
+Kerala,2026,3,339866671,24.06,30.23,6.17,Accelerating,No
+Manipur,2026,3,12504954,21.62,27.54,5.93,Accelerating,Yes
+Himachal Pradesh,2026,3,74009638,17.14,22.69,5.56,Accelerating,No
+Jammu and Kashmir,2026,3,205152298,20.54,25.71,5.17,Accelerating,Yes
+Tamil Nadu,2026,3,1178527333,19.23,23.48,4.25,Accelerating,No
+Puducherry,2026,3,22413464,18.15,21.8,3.65,Accelerating,No
+Ladakh,2026,3,10912529,20.95,24.26,3.3,Accelerating,Yes
+Karnataka,2026,3,4743862986,20.42,23.12,2.71,Accelerating,No
+Arunachal Pradesh,2026,3,48175805,30.44,32.59,2.16,Accelerating,Yes
+Punjab,2026,3,310789556,28.59,30.42,1.83,Accelerating,Yes
+Uttarakhand,2026,3,244659864,21.94,23.75,1.8,Accelerating,Yes
+Lakshadweep,2026,3,391556,31.54,32.47,0.93,Accelerating,Yes
+Haryana,2026,3,1224155389,20.1,20.99,0.89,Accelerating,No
+Tripura,2026,3,25509152,21.91,22.69,0.77,Accelerating,No
+Chandigarh,2026,3,27543498,24.1,24.35,0.25,Accelerating,Yes
+Goa,2026,3,55732197,20.62,20.76,0.14,Accelerating,No
+Andaman and Nicobar Islands,2026,3,8195743,21.61,21.75,0.13,Accelerating,No
+Rajasthan,2026,3,2716227864,17.11,16.9,-0.21,Decelerating,No
+Delhi,2026,3,1259414105,18.57,17.78,-0.79,Decelerating,No
+Andhra Pradesh,2026,3,3416150940,28.25,26.51,-1.74,Decelerating,No
+Telangana,2026,3,4049201005,27.39,25.41,-1.98,Decelerating,No
+Gujarat,2026,3,1293994660,25.93,23.79,-2.14,Decelerating,No
+Bihar,2026,3,2260252148,27.61,25.29,-2.32,Decelerating,No
+Uttar Pradesh,2026,3,3741291401,27.53,24.88,-2.65,Decelerating,No
+Jharkhand,2026,3,826716917,22.45,18.94,-3.51,Decelerating,No
+Chhattisgarh,2026,3,668146609,21.87,17.68,-4.19,Decelerating,No
+Maharashtra,2026,3,5218980180,25.48,21.2,-4.29,Decelerating,No
+Dadra and Nagar Haveli and Daman and Diu,2026,3,35318083,17.04,12.32,-4.72,Decelerating,No
+Mizoram,2026,3,5188025,36.24,31.28,-4.96,Decelerating,No
+Madhya Pradesh,2026,3,2357307463,24.3,19.04,-5.27,Decelerating,No
+West Bengal,2026,3,1857862732,26.36,21.04,-5.32,Decelerating,No
+Assam,2026,3,577278900,33.11,27.0,-6.12,Decelerating,No
+Odisha,2026,3,1503976447,21.51,14.43,-7.08,Decelerating,No
+Sikkim,2026,3,14957608,34.05,25.89,-8.17,Decelerating,No
+Nagaland,2026,3,13266446,30.67,18.65,-12.02,Decelerating,No
+Meghalaya,2026,3,23070847,29.45,16.07,-13.38,Decelerating,No

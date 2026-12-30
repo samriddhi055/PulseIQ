@@ -1,0 +1,281 @@
+Scenario,State,District,Selection_Rank,Scenario_Score
+Balanced (Original),Rajasthan,Jaisalmer,1,79.66284074605453
+Balanced (Original),Gujarat,Kachchh,2,78.89526542324246
+Balanced (Original),Haryana,Jhajjar,3,76.99426111908178
+Balanced (Original),Karnataka,Bengaluru Rural,4,76.49928263988522
+Balanced (Original),Telangana,Sangareddy,5,76.37733142037303
+Balanced (Original),Odisha,Sambalpur,6,74.70588235294117
+Balanced (Original),Bihar,Patna,7,74.46915351506456
+Balanced (Original),Odisha,Malkangiri,8,74.3041606886657
+Balanced (Original),Chhattisgarh,Raigarh,9,74.28981348637015
+Balanced (Original),Andhra Pradesh,West Godavari,10,74.23959827833572
+Balanced (Original),Gujarat,Bharuch,11,73.90243902439023
+Balanced (Original),Haryana,Sonipat,12,73.7302725968436
+Balanced (Original),Chhattisgarh,Dantewada,13,73.31420373027258
+Balanced (Original),Karnataka,Hassan,14,73.1922525107604
+Balanced (Original),Telangana,Rangareddy,15,73.0416068866571
+Balanced (Original),Odisha,Balangir,16,72.96269727403157
+Balanced (Original),Tamil Nadu,Krishnagiri,17,72.79053084648494
+Balanced (Original),Tamil Nadu,Kancheepuram,18,72.78335724533716
+Balanced (Original),Chhattisgarh,Bilaspur,19,72.7044476327116
+Balanced (Original),Odisha,Nuapada,20,72.56814921090387
+Growth First,Rajasthan,Jaisalmer,1,84.56958393113344
+Growth First,Gujarat,Kachchh,2,77.8909612625538
+Growth First,Odisha,Malkangiri,3,77.21664275466284
+Growth First,Haryana,Jhajjar,4,77.07317073170731
+Growth First,Arunachal Pradesh,West Kameng,5,76.23385939741752
+Growth First,Jharkhand,Deoghar,6,76.1477761836442
+Growth First,Karnataka,Bengaluru Rural,7,75.89670014347202
+Growth First,Haryana,Sonipat,8,75.53802008608322
+Growth First,Chhattisgarh,Dantewada,9,75.49497847919656
+Growth First,Odisha,Nuapada,10,75.40172166427547
+Growth First,Bihar,Patna,11,74.93543758967
+Growth First,Jharkhand,Dumka,12,73.75896700143473
+Growth First,Arunachal Pradesh,East Siang,13,73.4361549497848
+Growth First,Odisha,Balangir,14,73.36441893830703
+Growth First,Rajasthan,Banswara,15,73.14921090387375
+Growth First,Telangana,Sangareddy,16,72.84791965566714
+Growth First,Bihar,Jehanabad,17,72.77618364418937
+Growth First,Rajasthan,Phalodi,18,72.61119081779054
+Growth First,Haryana,Gurugram,19,72.28120516499283
+Growth First,Chhattisgarh,Bilaspur,20,72.18077474892397
+Coverage First,Gujarat,Kachchh,1,81.42037302725969
+Coverage First,Andhra Pradesh,West Godavari,2,79.519368723099
+Coverage First,Karnataka,Hassan,3,79.30416068866572
+Coverage First,Haryana,Jhajjar,4,78.56527977044477
+Coverage First,Rajasthan,Jaisalmer,5,78.22812051649929
+Coverage First,Tamil Nadu,Kancheepuram,6,78.07747489239598
+Coverage First,Chhattisgarh,Raigarh,7,77.21664275466284
+Coverage First,Odisha,Sambalpur,8,77.15208034433284
+Coverage First,Gujarat,Bharuch,9,77.01578192252511
+Coverage First,Tamil Nadu,Tiruvallur,10,76.52797704447633
+Coverage First,Chhattisgarh,Dantewada,11,76.33428981348636
+Coverage First,Odisha,Malkangiri,12,76.11908177905308
+Coverage First,Telangana,Sangareddy,13,76.09038737446198
+Coverage First,Odisha,Jharsuguda,14,75.69583931133428
+Coverage First,Maharashtra,Yavatmal,15,75.66714490674318
+Coverage First,Tamil Nadu,Krishnagiri,16,75.33715925394549
+Coverage First,Gujarat,Morbi,17,75.29411764705883
+Coverage First,Gujarat,Valsad,18,75.22238163558107
+Coverage First,Karnataka,Bengaluru South,19,75.02869440459109
+Coverage First,Odisha,Nuapada,20,74.89239598278336
+Transaction Activity First,Karnataka,Bengaluru Rural,1,83.38593974175036
+Transaction Activity First,Telangana,Sangareddy,2,83.14203730272597
+Transaction Activity First,Telangana,Rangareddy,3,82.03730272596844
+Transaction Activity First,Rajasthan,Jaisalmer,4,79.52654232424678
+Transaction Activity First,Andhra Pradesh,Guntur,5,78.68005738880917
+Transaction Activity First,Andhra Pradesh,West Godavari,6,78.55810616929699
+Transaction Activity First,Andhra Pradesh,Tirupati,7,78.3428981348637
+Transaction Activity First,Haryana,Gurugram,8,78.00573888091822
+Transaction Activity First,Andhra Pradesh,Sri Potti Sriramulu Nellore,9,75.86800573888092
+Transaction Activity First,Karnataka,Hassan,10,75.73170731707317
+Transaction Activity First,Andhra Pradesh,Eluru,11,75.27977044476327
+Transaction Activity First,Bihar,Patna,12,75.17934002869441
+Transaction Activity First,Odisha,Sambalpur,13,75.1219512195122
+Transaction Activity First,Karnataka,Bengaluru South,14,74.78479196556671
+Transaction Activity First,Andhra Pradesh,Annamayya,15,74.75609756097562
+Transaction Activity First,Chhattisgarh,Bilaspur,16,73.77331420373027
+Transaction Activity First,Chhattisgarh,Raipur,17,73.29268292682927
+Transaction Activity First,Haryana,Jhajjar,18,73.09899569583932
+Transaction Activity First,Chhattisgarh,Raigarh,19,72.91248206599712
+Transaction Activity First,Andhra Pradesh,Chittoor,20,72.78335724533717
+Market Size First,Telangana,Rangareddy,1,81.89383070301292
+Market Size First,Bihar,Patna,2,81.7790530846485
+Market Size First,Telangana,Sangareddy,3,80.6312769010043
+Market Size First,Haryana,Gurugram,4,80.08608321377332
+Market Size First,Karnataka,Bengaluru Rural,5,79.94261119081779
+Market Size First,Gujarat,Kachchh,6,79.51219512195122
+Market Size First,Andhra Pradesh,Guntur,7,77.24533715925395
+Market Size First,Andhra Pradesh,Tirupati,8,76.72883787661405
+Market Size First,Tamil Nadu,Tiruvallur,9,76.04017216642754
+Market Size First,Chhattisgarh,Raipur,10,75.98278335724535
+Market Size First,Tamil Nadu,Krishnagiri,11,75.7819225251076
+Market Size First,Haryana,Sonipat,12,75.55236728837878
+Market Size First,Maharashtra,Raigad,13,75.29411764705883
+Market Size First,Punjab,Ludhiana,14,74.519368723099
+Market Size First,Tamil Nadu,Tiruppur,15,74.40459110473458
+Market Size First,Gujarat,Surat,16,74.31850789096127
+Market Size First,Gujarat,Bharuch,17,74.23242467718795
+Market Size First,Bihar,Gaya,18,74.08895265423243
+Market Size First,Bihar,Bhagalpur,19,73.91678622668579
+Market Size First,Andhra Pradesh,Sri Potti Sriramulu Nellore,20,73.8593974175036
+Equal Weights,Karnataka,Bengaluru Rural,1,78.62266857962697
+Equal Weights,Telangana,Sangareddy,2,78.44332855093256
+Equal Weights,Gujarat,Kachchh,3,78.26398852223817
+Equal Weights,Bihar,Patna,4,77.72596843615494
+Equal Weights,Telangana,Rangareddy,5,77.54662840746055
+Equal Weights,Haryana,Gurugram,6,75.57388809182208
+Equal Weights,Rajasthan,Jaisalmer,7,75.07173601147775
+Equal Weights,Haryana,Jhajjar,8,74.71305595408894
+Equal Weights,Haryana,Sonipat,9,74.2467718794835
+Equal Weights,Andhra Pradesh,Guntur,10,73.81635581061693
+Equal Weights,Tamil Nadu,Krishnagiri,11,73.35007173601149
+Equal Weights,Gujarat,Bharuch,12,73.17073170731707
+Equal Weights,Andhra Pradesh,West Godavari,13,72.99139167862266
+Equal Weights,Andhra Pradesh,Tirupati,14,72.84791965566714
+Equal Weights,Chhattisgarh,Bilaspur,15,72.77618364418937
+Equal Weights,Tamil Nadu,Tiruvallur,16,72.34576757532281
+Equal Weights,Chhattisgarh,Raipur,17,71.98708751793401
+Equal Weights,Bihar,Bhagalpur,18,71.91535150645623
+Equal Weights,Karnataka,Hassan,19,71.34146341463415
+Equal Weights,Odisha,Sambalpur,20,71.01865136298422
+National_Merchant_Gap_Pct -5 pp,Rajasthan,Jaisalmer,1,79.43383732479859
+National_Merchant_Gap_Pct -5 pp,Gujarat,Kachchh,2,77.97814810727292
+National_Merchant_Gap_Pct -5 pp,Karnataka,Bengaluru Rural,3,77.46164882463304
+National_Merchant_Gap_Pct -5 pp,Telangana,Sangareddy,4,76.96611852996357
+National_Merchant_Gap_Pct -5 pp,Haryana,Jhajjar,5,76.22889305816135
+National_Merchant_Gap_Pct -5 pp,Bihar,Patna,6,75.16499282639884
+National_Merchant_Gap_Pct -5 pp,Telangana,Rangareddy,7,74.48846705661627
+National_Merchant_Gap_Pct -5 pp,Odisha,Sambalpur,8,73.7755214656219
+National_Merchant_Gap_Pct -5 pp,Haryana,Sonipat,9,73.58569694294228
+National_Merchant_Gap_Pct -5 pp,Chhattisgarh,Raigarh,10,73.19501158812494
+National_Merchant_Gap_Pct -5 pp,Andhra Pradesh,West Godavari,11,73.15196998123827
+National_Merchant_Gap_Pct -5 pp,Gujarat,Bharuch,12,72.98752897031233
+National_Merchant_Gap_Pct -5 pp,Odisha,Malkangiri,13,72.79108266195783
+National_Merchant_Gap_Pct -5 pp,Chhattisgarh,Bilaspur,14,72.75687010263768
+National_Merchant_Gap_Pct -5 pp,Odisha,Balangir,15,72.25140712945591
+National_Merchant_Gap_Pct -5 pp,Tamil Nadu,Krishnagiri,16,72.24257808188942
+National_Merchant_Gap_Pct -5 pp,Haryana,Gurugram,17,72.22712724864805
+National_Merchant_Gap_Pct -5 pp,Karnataka,Hassan,18,71.78126034654012
+National_Merchant_Gap_Pct -5 pp,Jharkhand,Deoghar,19,71.32214987308244
+National_Merchant_Gap_Pct -5 pp,Chhattisgarh,Dantewada,20,71.30559540889526
+National_Merchant_Gap_Pct +5 pp,Rajasthan,Jaisalmer,1,79.89184416731045
+National_Merchant_Gap_Pct +5 pp,Gujarat,Kachchh,2,79.812382739212
+National_Merchant_Gap_Pct +5 pp,Haryana,Jhajjar,3,77.75962918000221
+National_Merchant_Gap_Pct +5 pp,Odisha,Malkangiri,4,75.81723871537358
+National_Merchant_Gap_Pct +5 pp,Telangana,Sangareddy,5,75.78854431078247
+National_Merchant_Gap_Pct +5 pp,Odisha,Sambalpur,6,75.63624324026046
+National_Merchant_Gap_Pct +5 pp,Karnataka,Bengaluru Rural,7,75.5369164551374
+National_Merchant_Gap_Pct +5 pp,Chhattisgarh,Raigarh,8,75.38461538461539
+National_Merchant_Gap_Pct +5 pp,Andhra Pradesh,West Godavari,9,75.32722657543316
+National_Merchant_Gap_Pct +5 pp,Chhattisgarh,Dantewada,10,75.32281205164993
+National_Merchant_Gap_Pct +5 pp,Gujarat,Bharuch,11,74.81734907846817
+National_Merchant_Gap_Pct +5 pp,Tamil Nadu,Kancheepuram,12,74.7555457455027
+National_Merchant_Gap_Pct +5 pp,Karnataka,Hassan,13,74.60324467498069
+National_Merchant_Gap_Pct +5 pp,Odisha,Nuapada,14,74.25891181988743
+National_Merchant_Gap_Pct +5 pp,Haryana,Sonipat,15,73.87484825074495
+National_Merchant_Gap_Pct +5 pp,Bihar,Patna,16,73.77331420373028
+National_Merchant_Gap_Pct +5 pp,Tamil Nadu,Tiruvallur,17,73.69385277563184
+National_Merchant_Gap_Pct +5 pp,Odisha,Balangir,18,73.67398741860723
+National_Merchant_Gap_Pct +5 pp,Tamil Nadu,Krishnagiri,19,73.33848361108046
+National_Merchant_Gap_Pct +5 pp,Rajasthan,Banswara,20,73.32082551594746
+User_YoY_Growth_Pct -5 pp,Rajasthan,Jaisalmer,1,78.59397417503587
+User_YoY_Growth_Pct -5 pp,Gujarat,Kachchh,2,78.5404112864658
+User_YoY_Growth_Pct -5 pp,Telangana,Sangareddy,3,77.7197513151602
+User_YoY_Growth_Pct -5 pp,Karnataka,Bengaluru Rural,4,77.18029650884743
+User_YoY_Growth_Pct -5 pp,Andhra Pradesh,West Godavari,5,77.06551889048302
+User_YoY_Growth_Pct -5 pp,Haryana,Jhajjar,6,76.68483978957437
+User_YoY_Growth_Pct -5 pp,Karnataka,Hassan,7,75.96747967479675
+User_YoY_Growth_Pct -5 pp,Odisha,Sambalpur,8,75.41080822572931
+User_YoY_Growth_Pct -5 pp,Chhattisgarh,Raigarh,9,74.87135341941654
+User_YoY_Growth_Pct -5 pp,Gujarat,Bharuch,10,74.38163558106169
+User_YoY_Growth_Pct -5 pp,Bihar,Patna,11,74.37398373983739
+User_YoY_Growth_Pct -5 pp,Telangana,Rangareddy,12,74.12338593974175
+User_YoY_Growth_Pct -5 pp,Tamil Nadu,Krishnagiri,13,73.58775705404113
+User_YoY_Growth_Pct -5 pp,Andhra Pradesh,Tirupati,14,73.57819225251076
+User_YoY_Growth_Pct -5 pp,Odisha,Malkangiri,15,73.34672405547585
+User_YoY_Growth_Pct -5 pp,Haryana,Sonipat,16,72.91630798660927
+User_YoY_Growth_Pct -5 pp,Chhattisgarh,Bilaspur,17,72.91248206599712
+User_YoY_Growth_Pct -5 pp,Karnataka,Bengaluru South,18,72.70970827355333
+User_YoY_Growth_Pct -5 pp,Odisha,Balangir,19,72.70970827355333
+User_YoY_Growth_Pct -5 pp,Odisha,Jharsuguda,20,72.6312769010043
+User_YoY_Growth_Pct +5 pp,Rajasthan,Jaisalmer,1,80.73170731707317
+User_YoY_Growth_Pct +5 pp,Gujarat,Kachchh,2,79.25011956001912
+User_YoY_Growth_Pct +5 pp,Haryana,Jhajjar,3,77.3036824485892
+User_YoY_Growth_Pct +5 pp,Karnataka,Bengaluru Rural,4,75.818268770923
+User_YoY_Growth_Pct +5 pp,Odisha,Malkangiri,5,75.26159732185556
+User_YoY_Growth_Pct +5 pp,Telangana,Sangareddy,6,75.03491152558583
+User_YoY_Growth_Pct +5 pp,Bihar,Patna,7,74.56432329029171
+User_YoY_Growth_Pct +5 pp,Haryana,Sonipat,8,74.54423720707796
+User_YoY_Growth_Pct +5 pp,Chhattisgarh,Dantewada,9,74.20373027259683
+User_YoY_Growth_Pct +5 pp,Odisha,Sambalpur,10,74.00095648015302
+User_YoY_Growth_Pct +5 pp,Jharkhand,Deoghar,11,73.75896700143471
+User_YoY_Growth_Pct +5 pp,Chhattisgarh,Raigarh,12,73.70827355332375
+User_YoY_Growth_Pct +5 pp,Odisha,Nuapada,13,73.67957914873266
+User_YoY_Growth_Pct +5 pp,Gujarat,Bharuch,14,73.42324246771878
+User_YoY_Growth_Pct +5 pp,Odisha,Balangir,15,73.21568627450979
+User_YoY_Growth_Pct +5 pp,Tamil Nadu,Kancheepuram,16,73.19177427068387
+User_YoY_Growth_Pct +5 pp,Rajasthan,Banswara,17,72.82831181252988
+User_YoY_Growth_Pct +5 pp,Tamil Nadu,Tiruvallur,18,72.7144906743185
+User_YoY_Growth_Pct +5 pp,Chhattisgarh,Bilaspur,19,72.4964131994261
+User_YoY_Growth_Pct +5 pp,Gujarat,Morbi,20,72.20086083213774
+Transactions_Per_User -5 pp,Gujarat,Kachchh,1,80.58727881396462
+Transactions_Per_User -5 pp,Rajasthan,Jaisalmer,2,79.29220468675274
+Transactions_Per_User -5 pp,Haryana,Jhajjar,3,77.71783835485414
+Transactions_Per_User -5 pp,Tamil Nadu,Kancheepuram,4,75.53132472501196
+Transactions_Per_User -5 pp,Tamil Nadu,Tiruvallur,5,75.142993782879
+Transactions_Per_User -5 pp,Haryana,Sonipat,6,75.00143472022955
+Transactions_Per_User -5 pp,Karnataka,Bengaluru Rural,7,74.99952175992348
+Transactions_Per_User -5 pp,Telangana,Sangareddy,8,74.84074605451936
+Transactions_Per_User -5 pp,Gujarat,Bharuch,9,74.71640363462458
+Transactions_Per_User -5 pp,Odisha,Malkangiri,10,74.70492587278812
+Transactions_Per_User -5 pp,Bihar,Patna,11,74.66092778574844
+Transactions_Per_User -5 pp,Jharkhand,Deoghar,12,74.4524151123864
+Transactions_Per_User -5 pp,Chhattisgarh,Raigarh,13,74.18268770923004
+Transactions_Per_User -5 pp,Odisha,Sambalpur,14,74.13868962219033
+Transactions_Per_User -5 pp,Gujarat,Morbi,15,74.12147297943568
+Transactions_Per_User -5 pp,Chhattisgarh,Dantewada,16,73.89765662362505
+Transactions_Per_User -5 pp,Rajasthan,Banswara,17,73.89574366331898
+Transactions_Per_User -5 pp,Odisha,Nuapada,18,73.49402199904351
+Transactions_Per_User -5 pp,Odisha,Balangir,19,73.25490196078431
+Transactions_Per_User -5 pp,Tamil Nadu,Krishnagiri,20,73.16690578670493
+Transactions_Per_User +5 pp,Rajasthan,Jaisalmer,1,80.03347680535627
+Transactions_Per_User +5 pp,Karnataka,Bengaluru Rural,2,77.99904351984696
+Transactions_Per_User +5 pp,Telangana,Sangareddy,3,77.91391678622668
+Transactions_Per_User +5 pp,Gujarat,Kachchh,4,77.20325203252033
+Transactions_Per_User +5 pp,Haryana,Jhajjar,5,76.27068388330942
+Transactions_Per_User +5 pp,Andhra Pradesh,West Godavari,6,75.67957914873266
+Transactions_Per_User +5 pp,Odisha,Sambalpur,7,75.273075083692
+Transactions_Per_User +5 pp,Telangana,Rangareddy,8,74.82926829268291
+Transactions_Per_User +5 pp,Chhattisgarh,Raigarh,9,74.39693926351026
+Transactions_Per_User +5 pp,Bihar,Patna,10,74.27737924438067
+Transactions_Per_User +5 pp,Karnataka,Hassan,11,74.26207556193208
+Transactions_Per_User +5 pp,Odisha,Malkangiri,12,73.90339550454327
+Transactions_Per_User +5 pp,Gujarat,Bharuch,13,73.0884744141559
+Transactions_Per_User +5 pp,Chhattisgarh,Bilaspur,14,72.9746532759445
+Transactions_Per_User +5 pp,Chhattisgarh,Dantewada,15,72.73075083692012
+Transactions_Per_User +5 pp,Odisha,Balangir,16,72.6704925872788
+Transactions_Per_User +5 pp,Andhra Pradesh,Tirupati,17,72.64371114299377
+Transactions_Per_User +5 pp,Haryana,Sonipat,18,72.45911047345767
+Transactions_Per_User +5 pp,Tamil Nadu,Krishnagiri,19,72.41415590626494
+Transactions_Per_User +5 pp,Odisha,Jharsuguda,20,72.33763749402199
+Registered_Users -5 pp,Rajasthan,Jaisalmer,1,82.18837032660984
+Registered_Users -5 pp,Gujarat,Kachchh,2,78.56527977044477
+Registered_Users -5 pp,Odisha,Malkangiri,3,77.82260106338087
+Registered_Users -5 pp,Haryana,Jhajjar,4,77.7508650519031
+Registered_Users -5 pp,Chhattisgarh,Dantewada,5,77.34829943455144
+Registered_Users -5 pp,Odisha,Sambalpur,6,76.16338931555407
+Registered_Users -5 pp,Karnataka,Bengaluru Rural,7,75.98615916955016
+Registered_Users -5 pp,Odisha,Nuapada,8,75.85787830196641
+Registered_Users -5 pp,Telangana,Sangareddy,9,75.6122879567896
+Registered_Users -5 pp,Chhattisgarh,Raigarh,10,75.5456156637691
+Registered_Users -5 pp,Arunachal Pradesh,West Kameng,11,74.68393957295974
+Registered_Users -5 pp,Odisha,Balangir,12,74.17419191492952
+Registered_Users -5 pp,Andhra Pradesh,West Godavari,13,74.14212169803359
+Registered_Users -5 pp,Odisha,Jharsuguda,14,73.87374461979914
+Registered_Users -5 pp,Gujarat,Bharuch,15,73.63321799307958
+Registered_Users -5 pp,Haryana,Sonipat,16,73.31589163642501
+Registered_Users -5 pp,Karnataka,Hassan,17,73.2019579711368
+Registered_Users -5 pp,Bihar,Patna,18,73.08549244661997
+Registered_Users -5 pp,Rajasthan,Banswara,19,73.07283315047684
+Registered_Users -5 pp,Tamil Nadu,Kancheepuram,20,72.86184488142459
+Registered_Users +5 pp,Gujarat,Kachchh,1,79.22525107604018
+Registered_Users +5 pp,Telangana,Sangareddy,2,77.14237488395645
+Registered_Users +5 pp,Rajasthan,Jaisalmer,3,77.1373111654992
+Registered_Users +5 pp,Karnataka,Bengaluru Rural,4,77.01240611022028
+Registered_Users +5 pp,Haryana,Jhajjar,5,76.23765718626045
+Registered_Users +5 pp,Bihar,Patna,6,75.85281458350916
+Registered_Users +5 pp,Telangana,Rangareddy,7,74.5851970630433
+Registered_Users +5 pp,Andhra Pradesh,West Godavari,8,74.33707485863786
+Registered_Users +5 pp,Gujarat,Bharuch,9,74.17166005570091
+Registered_Users +5 pp,Haryana,Sonipat,10,74.14465355726222
+Registered_Users +5 pp,Tamil Nadu,Krishnagiri,11,73.53869524854419
+Registered_Users +5 pp,Tamil Nadu,Tiruvallur,12,73.39184741328383
+Registered_Users +5 pp,Odisha,Sambalpur,13,73.2483753903283
+Registered_Users +5 pp,Karnataka,Hassan,14,73.182547050384
+Registered_Users +5 pp,Chhattisgarh,Raigarh,15,73.03401130897123
+Registered_Users +5 pp,Chhattisgarh,Bilaspur,16,72.70655751540214
+Registered_Users +5 pp,Tamil Nadu,Kancheepuram,17,72.70486960924973
+Registered_Users +5 pp,Andhra Pradesh,Tirupati,18,72.04489830365432
+Registered_Users +5 pp,Haryana,Gurugram,19,71.97231833910035
+Registered_Users +5 pp,Jharkhand,Deoghar,20,71.82040678538273

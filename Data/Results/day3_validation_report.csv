@@ -1,0 +1,19 @@
+Validation_Check,Status
+Scoring weights sum to 100%,Passed
+Opportunity scores within range,Passed
+No missing opportunity scores,Passed
+No duplicate scored districts,Passed
+Eligible districts available,Passed
+Historical backtesting completed,Passed
+All baseline strategies evaluated,Passed
+All weight scenarios tested,Passed
+Budget within limit,Passed
+No negative merchant allocations,Passed
+District acquisition capacity respected,Passed
+State budget limits respected,Passed
+Merchant allocation reconciled,Passed
+Activation estimates reconciled,Passed
+All expansion strategies completed,Passed
+All strategy budgets within limit,Passed
+Validation charts created,Passed
+Simulator charts created,Passed

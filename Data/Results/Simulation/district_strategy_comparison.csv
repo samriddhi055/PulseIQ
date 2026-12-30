@@ -1,0 +1,24 @@
+State,District,Balanced,Growth First,Coverage First,Strategies_Selected,Selection_Type
+Rajasthan,Jaisalmer,731,888,709,3,All Strategies
+Gujarat,Kachchh,716,811,741,3,All Strategies
+Haryana,Jhajjar,699,802,712,3,All Strategies
+Gujarat,Bharuch,656,717,682,3,All Strategies
+Haryana,Sonipat,655,769,653,3,All Strategies
+Rajasthan,Banswara,536,628,559,3,All Strategies
+Gujarat,Morbi,502,583,533,3,All Strategies
+Telangana,Sangareddy,708,0,704,2,Two Strategies
+Karnataka,Bengaluru Rural,694,790,0,2,Two Strategies
+Telangana,Rangareddy,590,0,568,2,Two Strategies
+Haryana,Gurugram,541,637,0,2,Two Strategies
+Gujarat,Valsad,475,0,502,2,Two Strategies
+Rajasthan,Phalodi,469,557,0,2,Two Strategies
+Karnataka,Hassan,621,0,0,1,Strategy Specific
+Karnataka,Bengaluru South,497,0,0,1,Strategy Specific
+Bihar,Bhagalpur,0,569,0,1,Strategy Specific
+Bihar,Jehanabad,0,559,0,1,Strategy Specific
+Bihar,Patna,0,780,0,1,Strategy Specific
+Odisha,Balangir,0,0,590,1,Strategy Specific
+Odisha,Jharsuguda,0,0,292,1,Strategy Specific
+Odisha,Malkangiri,0,0,620,1,Strategy Specific
+Odisha,Nuapada,0,0,567,1,Strategy Specific
+Odisha,Sambalpur,0,0,658,1,Strategy Specific
